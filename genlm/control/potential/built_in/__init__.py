@@ -3,6 +3,7 @@ from .wcfg import WCFG, BoolCFG
 from .wfsa import WFSA, BoolFSA
 from .json import JsonSchema
 from .canonical import CanonicalTokenization
+from .lsp import LSP
 
 __all__ = [
     "PromptedLLM",
@@ -12,4 +13,5 @@ __all__ = [
     "WFSA",
     "BoolFSA",
     "CanonicalTokenization",
+    "LSP"
 ]
